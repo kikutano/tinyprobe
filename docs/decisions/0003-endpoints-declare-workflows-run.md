@@ -1,6 +1,6 @@
 # 0003 — Endpoints declare, workflows run
 
-- **Status:** Accepted
+- **Status:** Superseded by [0005 — Endpoints first, workflows on top](0005-endpoints-first.md) on 2026-12-12. Its rules for workflows (they start from zero and pass values with `save`) are kept there; "a single call is stateless" is not.
 - **Date:** 2026-10-26
 
 ## Context
